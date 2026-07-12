@@ -1,0 +1,6 @@
+LangGraph is a framework for building stateful, multi-agent applications with LLMs.
+It extends LangChain by adding graph-based orchestration, allowing developers to define
+nodes (steps) and edges (transitions) to control complex agent workflows.
+
+Model Context Protocol (MCP) is a standardized way for AI applications to connect to
+external tools and data sources through a client-server architecture.
